@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mimicenzymes.litematicafiller.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ScreenInterceptorMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "GuiMainMenuMixin",
+    "GuiMaterialListMixin",
+    "MaterialListBaseMixin",
+    "BlockEntityMixin",
+    "LootableContainerBlockEntityMixin",
+    "CrafterBlockEntityMixin",
+    "SchematicPlacementMixin",
+    "MaterialListPlacementAccessor",
+    "MixinClientPlayerEntity",
+    "jackf.MemoryBankAccessMixin",
+    "jackf.SearchRequestMixin",
+    "jackf.SearchRequestPopulatorMixin",
+    "jackf.SearchInvokerMixin",
+    "jackf.MemoryKeyImplMixin",
+    "jackf.ChestTrackerScreenMixin",
+    "jackf.EditMemoryBankScreenMixin",
+    "jackf.ItemStackUtilMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

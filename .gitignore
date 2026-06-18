@@ -1,0 +1,49 @@
+# Build and Cache
+.gradle/
+build/
+out/
+bin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+
+# Runtime
+run/
+logs/
+captured_logs/
+crash-reports/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Fabric/Loom
+.gradle-home
+.loom
+
+# Claude Code
+.claude/
+
+# External projects
+printer/
+
+# Release artifacts
+upload/
+
+# Screenshots
+pictures/
+
+# Crash reports
+crashes/
+
+# Local dependency JARs
+libs/

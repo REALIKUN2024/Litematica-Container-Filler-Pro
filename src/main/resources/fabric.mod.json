@@ -1,0 +1,41 @@
+{
+    "schemaVersion": 1,
+    "id": "litematica_container_filler",
+    "version": "0.9.4",
+    "name": "Litematica Container Filler",
+    "description": "Litematica mod for auto-filling containers",
+    "authors": [
+        "MimicEnzymes"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "icon": "assets/litematica_container_filler/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.mimicenzymes.litematicafiller.LitematicaContainerFillerClient"
+        ],
+        "client": [
+            "com.mimicenzymes.litematicafiller.LitematicaContainerFillerClient"
+        ],
+        "modmenu": [
+            "com.mimicenzymes.litematicafiller.config.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "litematica_container_filler.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.11",
+        "minecraft": ">=1.21.3 <=1.21.4",
+        "java": ">=21",
+        "malilib": "*",
+        "litematica": "*"
+    },
+    "suggests": {
+        "quickshulker": "*",
+        "modmenu": "*",
+        "chesttracker": "*",
+        "whereisit": "*"
+    }
+}

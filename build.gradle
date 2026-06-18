@@ -1,0 +1,49 @@
+plugins {
+    id 'fabric-loom' version '1.15-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+    maven { url "https://bmclapi2.bangbang93.com/maven" }
+    maven { url "https://maven.aliyun.com/repository/public" }
+    maven { url "https://maven.fabricmc.net/" }
+    maven { url "https://masa.dy.fi/maven/" }
+    maven { url "https://maven.jackf.red/releases" }
+    maven { url "https://api.modrinth.com/maven" }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    modImplementation name: 'litematica-fabric-1.21.4-0.21.6'
+    modImplementation name: 'malilib-fabric-1.21.4-0.23.5'
+    modCompileOnly name: 'modmenu-13.0.3'
+    modLocalRuntime name: 'modmenu-13.0.3'
+    modCompileOnly name: 'quickshulker-2.3.3-1.21.4'
+    modLocalRuntime name: 'quickshulker-2.3.3-1.21.4'
+    modCompileOnly "maven.modrinth:chest-tracker:2.6.5+1.21.4"
+    modLocalRuntime "maven.modrinth:chest-tracker:2.6.5+1.21.4"
+    modCompileOnly "maven.modrinth:where-is-it:2.6.4+1.21.2"
+    modLocalRuntime "maven.modrinth:where-is-it:2.6.4+1.21.2"
+    modCompileOnly "red.jackf.jackfredlib:jackfredlib:0.10.6+1.21.4"
+    modLocalRuntime "red.jackf.jackfredlib:jackfredlib:0.10.6+1.21.4"
+    implementation include("com.belerweb:pinyin4j:2.5.1")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
